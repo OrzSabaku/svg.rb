@@ -40,6 +40,9 @@
    Ruby
   </text>
 
+  <!-- text-anchorは，座標に対する文字の配置を考える． -->
+  <!-- HTMLのtext-alignとは考え方が違うので注意． -->
+  <!-- lineタグでその対象になる「アンカー」に破線を引いているので，参考にされたい． -->
   <text
     x="760"
     y="100"
@@ -50,4 +53,16 @@
   >
     19.63%
   </text>
+
+  <line
+    x1="760"
+    y1="0"
+    x2="760"
+    y2="400"
+    stroke="#ffffff"
+    stroke-width="1"
+    stroke-dasharray="4 4"
+    >
+
+  </line>
 </svg>
