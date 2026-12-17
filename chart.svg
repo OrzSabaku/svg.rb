@@ -1,0 +1,28 @@
+<!-- xmlns: 名前空間のこと -->
+<!-- viewBox: svg内部で使用する座標の範囲 -->
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="800"
+  height="400"
+  viewBox="0 0 800 400">
+
+  <rect width="800" height="400" fill="#0d1117" />
+
+  <rect
+    x="40"
+    y="40"
+    width="400"
+    height="24"
+    rx="4"
+    fill="#701516"
+  />
+
+  <circle
+    cx="40"
+    cy="100"
+    r="8"
+    fill="#701516"
+    stroke="#ffffff"
+    stroke-width="1"
+    stroke-opacity="0.5"
+  />
+</svg>
