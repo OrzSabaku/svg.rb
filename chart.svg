@@ -25,4 +25,16 @@
     stroke-width="1"
     stroke-opacity="0.5"
   />
+
+  <text
+   x="60"
+   y="102"
+   fill="#f0f6fc"
+   font-family="system-ui, sans-serif"
+   font-size="18"
+   font-weight="600"
+   dominant-baseline="middle"
+   >
+   Ruby
+  </text>
 </svg>
